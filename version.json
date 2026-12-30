@@ -19,8 +19,8 @@
   },
   {
    "build": 1798640800,
-   "size": 1407672,
-   "sha256": "08c725fa694a5fa93672fc2e7bc9aa2a7f0a76e4fd267166eae1cd4512103a0b",
+   "size": 1568324,
+   "sha256": "e5fdd519745195f4d450028870435edface8a9a36285d4bf9286d437c4f5bdc2",
    "path": "patches/delta-1798640800.pck.b64",
    "encoding": "base64"
   }
@@ -29,5 +29,5 @@
  "min_permissions_version": 1,
  "requires_new_apk": false,
  "apk_url": "",
- "signature": "FNfDovwWdjSZLk1B/DVweMlX8n0t0jNFkUe7g+k8D4q1bBuKc719gTwjHuJhhR6aRO6lL7DVT2Fg6p8dVSWt+EemBZrtJqS3IfmjK7/ocjjrGmhxn/QSYhXugvqFpDnT/Pj776aQHW9hKvNosSwQ5RNolSCjvfz2pUVNn2m/Hs4cPX18XD9aks1DSOt+/CZb8qnx7L1TKhWjX0aaoVu+jUhoz5l1IlRhOQTpOfKh8jKrZ+Zv3LuLe56WiI1hxdM/8dDGoSb8/qiWODZ8bsFMaYmmxCv0HNNtYWxe/yOJQOVOciN0tJ2CFWd1pApAsH2AgfIdzjlLQazKy1TdklhePg=="
+ "signature": "zJ3tQPHOI8mnWc5WyRiXyCseuIOYmdxnqHj06tfCurrMwinHfnVIT0/J3CXnzHgr1IEzPfxRlgFWSpnT3+YazCuPnfklmbd60PKrx9QtNOT7gEYhIT+0psOziwm5ekMuBw3iLB/YzJKw1L1Ve66YRVDTzY9Cc/1KkyZRFOGBFkQ6iGZE+en8mRHpiRh73bl+hr+ZnFanf+pNP6lUL+2JVgcq027Tfn2kVA/E2vNQ6+APorKofLAkg3AFJh8qNhp53LVcvmJ1YVc7vXCACppwKj6dETy33aamh5ZtR6CGugOdjROjQCghqA9cTFy1UaSXQOPnHrwzv83UNnhpLT6H4g=="
 }
