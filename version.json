@@ -1,0 +1,19 @@
+{
+ "format": 2,
+ "build": 1798623600,
+ "base_build": 1798620000,
+ "deltas": [
+  {
+   "build": 1798623600,
+   "size": 1124,
+   "sha256": "c05bc1cf7cd3997b4608ab5759e947873fc2bf53d8ff6343e624f918d7c8fe4b",
+   "path": "patches/delta-1798623600.pck.b64",
+   "encoding": "base64"
+  }
+ ],
+ "min_engine_version": "4.8",
+ "min_permissions_version": 1,
+ "requires_new_apk": false,
+ "apk_url": "",
+ "signature": "L3kfX8+hcoTw+WXWB6W1BV0w4IFUx5BwyCYuiUKFCqX+CJMgmdaRdmWIYdy6cuQ22T4SJckDRZGGwSqFrABP3BGg8fSnGFnCav8X+4z7cyBwArN7yNvfO8UopeWjWqsc6Fb2aPADcVQ5WQllZj4frSW4L9poU385ETwGjGv43rPd9/+UY7eIH+eFVxjhHi5bHrsInKQ6tDkK2jPxTIwxta8/H8MxFkaDd3XpSZTD5t35Sky2pQeEECDBC5EgzZtM1OsI6IHO+SEpM2lYgIJfcmN8N4JzoGV/l+OsGD4ac8CYlwONZGiPbgykCAmi60Mh5igJwBlSArTr64t7uyen2Q=="
+}
