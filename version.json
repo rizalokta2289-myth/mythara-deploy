@@ -1,6 +1,6 @@
 {
  "format": 2,
- "build": 1798684000,
+ "build": 1798687600,
  "base_build": 1798630000,
  "deltas": [
   {
@@ -100,11 +100,18 @@
    "sha256": "197852852fb9610d1dc4a1884d51a66d21a142f3037fe4b5134cdf96907ab4c1",
    "path": "patches/delta-1798684000.pck.b64",
    "encoding": "base64"
+  },
+  {
+   "build": 1798687600,
+   "size": 1508152,
+   "sha256": "7cb7b357487797ddddc4a44177395bb1a4abd968aa76155c5a522bbf8461f4d3",
+   "path": "patches/delta-1798687600.pck.b64",
+   "encoding": "base64"
   }
  ],
  "min_engine_version": "4.8",
  "min_permissions_version": 1,
  "requires_new_apk": false,
  "apk_url": "",
- "signature": "vUYsWK7zGYJzK0O+yGIIAKoGfbXmSL60BDXKbuSCqAdqNgEC6zKhrtEaICJ7cjYLhlQKE727uvQf2Z3J3juNg3Xlz/gyX/GZ5yd4Jm+kzK6w3HZkvydRN3RymO1V01yITniUv4cRGSePrL0ZEGUqs8YgGtAIl3330YukgqklDulQvhYO5Zv3YOAY1rqnFlW3n6/F4289w9UIkMwEJPDccPlzWjIeaPkxnuraIQqDIVzWk6ce7j2GzD4DhlJvbI/k90NJg+aH/c9j8uTdaUy7kEtMm9jxdt/sBM2heCz0z/GC81ehAorYJSDwNM2N70Cx7wqKzW8oI2F2uxpnrfOKmA=="
+ "signature": "BZT3IBbTaW57ooEeAuIQYofKh9PbixxUrZEfJblhE0WgvI/kOfFYTGSvpKhlgsSObPX1NoN0u5IB5U6uf4XrOfRar8WnCr69ShrTTXlqkfbh1fjtxgO1bJyZGD9bPxf04Hf5DOiDkhKwmEl99CJ7Vxqe3XvANwqwzJ5HvSxGznIc0neByCatux/VKM3K/7WVDcezOj9861Ba3fMOJPji4ts6Msx14luGrh0EIAqTgrJ7NPhIiI4yc54/ip9cFEWLF6jhbIabXfS9cU9q2aoFBSc3jnOUJcDy8BdW0WUkmzt2PoLa9a20WB0wuPIKb/GS8V1dY5O4JYWtFJW6qyZhiQ=="
 }
